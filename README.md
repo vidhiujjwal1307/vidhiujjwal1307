@@ -1,143 +1,77 @@
-<h1 align="center">Hi 👋, I'm Vidhi Ujjwal</h1>
+<h1 align="center">Hi, I'm Vidhi Ujjwal 👋</h1>
 
-<h3 align="center">
-Full Stack Developer • AI Enthusiast
-</h3>
+<h3 align="center">Full Stack Developer | AI Enthusiast</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&pause=1000&color=FF69B4&center=true&vCenter=true&width=800&lines=Building+Products+That+Make+an+Impact+🚀;Full+Stack+Developer+💻;AI+Enthusiast+🤖;Turning+Ideas+into+Reality+✨;Always+Learning.+Always+Building.+🌸"/>
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=vidhiujjwal1307&label=Profile+Views&color=ff69b4&style=for-the-badge"/>
+  <a href="https://leetcode.com/u/vidhiujjwal72006/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=vidhiujjwal1307&label=Profile%20Views&color=2563EB&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
-# 👩‍💻 About Me
+## About Me
 
-🎓 **B.Tech CSE (Artificial Intelligence)** student at **Bennett University**
+I'm a B.Tech Computer Science student specializing in Artificial Intelligence at Bennett University. I enjoy building full stack applications, exploring practical uses of AI, and solving problems with code.
 
-💻 Passionate about building **Full Stack & AI-powered applications**
-
-🚀 Developing innovative solutions with **modern web technologies and AI**
-
-🌱 Exploring **Open Source, System Design & Modern Web Technologies**
-
-📚 Solving **Data Structures & Algorithms** consistently
-
-✨ I love transforming ideas into products that solve real-world problems.
+I love taking an idea from concept to a working product: designing useful features, building the frontend and backend, and making the experience clear and reliable. I’m also interested in open source, system design, and improving my data structures and algorithms skills.
 
 ---
 
-# 🚀 Tech Stack
+## Skills & Tools
 
-### 💻 Languages
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F51?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFB703?style=for-the-badge\&logo=javascript)
-![SQL](https://img.shields.io/badge/SQL-8E44AD?style=for-the-badge)
-
-### 🎨 Frontend
-
-![React](https://img.shields.io/badge/React-FF69B4?style=for-the-badge\&logo=react\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-EC4899?style=for-the-badge\&logo=tailwind-css)
-
-### ⚙️ Backend
-
-![FastAPI](https://img.shields.io/badge/FastAPI-EC4899?style=for-the-badge\&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge\&logo=node.js)
-![Express](https://img.shields.io/badge/Express-222222?style=for-the-badge\&logo=express)
-
-### 🗄️ Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql)
-![SQLite](https://img.shields.io/badge/SQLite-FF69B4?style=for-the-badge\&logo=sqlite)
-
-### 🛠 Tools
-
-![Git](https://img.shields.io/badge/Git-F1502F?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge\&logo=visual-studio-code)
-
----
-
-# 🚀 Featured Projects
-
-## 👩‍💼 HR Recruitment
-
-An AI-powered recruitment platform designed to streamline the hiring process. It helps manage job postings, candidate applications, recruitment workflows, and candidate information through a modern full-stack architecture.
-
----
-
-## 💰 FinTrack AI
-
-A full-stack personal finance management application that enables secure authentication, expense tracking, budgeting, analytics, and interactive visualizations. Built with React, FastAPI, SQLAlchemy, and Recharts, it helps users monitor spending habits and gain AI-inspired financial insights.
-
----
-
-# 🌱 Currently Learning
-
-🧩 Advanced Data Structures & Algorithms
-
-🏗️ System Design
-
-🤖 AI & Machine Learning
-
-⚛️ Advanced React
-
-⚡ FastAPI
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<a href="https://git.io/streak-stats">
-<img src="https://streak-stats.demolab.com?user=vidhiujjwal1307&theme=radical&hide_border=true"/>
-</a>
-
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
 
-# 📊 GitHub Stats
+## Featured Projects
+
+### HireSight
+
+An AI-powered recruitment platform designed to streamline hiring. It helps manage job postings, candidate applications, recruitment workflows, and candidate information through a modern full stack architecture.
+
+### DayFlow
+
+A full stack personal finance management application with secure authentication, expense tracking, budgeting, analytics, and interactive visualizations. Built with React, FastAPI, SQLAlchemy, and Recharts to help users understand their spending and financial habits.
+
+---
+
+## What I'm Working On
+
+- Strengthening my data structures and algorithms skills
+- Learning system design and modern application architecture
+- Exploring AI and machine learning
+- Building full stack projects and improving my React and FastAPI skills
+
+---
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/vidhiujjwal77](https://www.linkedin.com/in/vidhiujjwal77)
+- **LeetCode:** [leetcode.com/u/vidhiujjwal72006](https://leetcode.com/u/vidhiujjwal72006/)
+- **Email:** [vidhiujjwal07@gmail.com](mailto:vidhiujjwal07@gmail.com)
+
+---
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vidhiujjwal1307&show_icons=true&theme=radical&hide_border=true&count_private=true"/>
-
+  Thanks for visiting my profile. I'm always glad to connect with people building useful things.
 </p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vidhiujjwal1307&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 📫 Connect With Me
-
-💼 **LinkedIn**
-
-[www.linkedin.com/in/vidhiujjwal77](http://www.linkedin.com/in/vidhiujjwal77)
-
-📧 **Email**
-
-[vidhiujjwal07@gmail.com](mailto:vidhiujjwal07@gmail.com)
-
----
-
-<h3 align="center">
-✨ Thanks for visiting my profile! Let's build something amazing together. ✨
-</h3>
